@@ -106,16 +106,16 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <!-- GitHub Stats Extended (Sucesor oficial y estable de github-readme-stats) -->
-  <img src="https://github-stats-extended.vercel.app/api?username=ReyesXTech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" height="150" />
+  <!-- Seguidores (Dinámico y 100% estable vía Shields.io) -->
+  <img src="https://img.shields.io/github/followers/ReyesXTech?style=for-the-badge&logo=github&color=3B82F6&label=Followers" alt="Followers" />
   
-  <!-- GitHub Profile Trophy (Alternativa estable a Streak Stats, muestra rachas y logros) -->
-  <img src="https://github-profile-trophy.vercel.app/?username=ReyesXTech&theme=tokyonight&no-frame=true&margin-w=4&margin-h=4" alt="GitHub Profile Trophy" height="150" />
-</div>
-
-<div align="center">
-  <!-- Top Languages (Sucesor oficial y estable) -->
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ReyesXTech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <!-- Visitas al Perfil (Servicio estable y muy popular) -->
+  <img src="https://komarev.com/ghpvc/?username=ReyesXTech&color=3B82F6&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
+  
+  <br><br>
+  
+  <!-- Lenguajes principales (Estáticos, pero efectivos y sin fallos de carga) -->
+  <img src="https://img.shields.io/badge/Top%20Languages-Python%20%7C%20TypeScript%20%7C%20C%23-3B82F6?style=for-the-badge&logo=github" alt="Top Languages" />
 </div>
 
 <br>
