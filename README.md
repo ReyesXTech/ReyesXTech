@@ -106,11 +106,16 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ReyesXTech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" height="150" />
-  <img src="https://streak-stats.demolab.com/?user=ReyesXTech&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" height="150" />
+  <!-- GitHub Stats Extended (Sucesor oficial y estable de github-readme-stats) -->
+  <img src="https://github-stats-extended.vercel.app/api?username=ReyesXTech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" height="150" />
+  
+  <!-- GitHub Profile Trophy (Alternativa estable a Streak Stats, muestra rachas y logros) -->
+  <img src="https://github-profile-trophy.vercel.app/?username=ReyesXTech&theme=tokyonight&no-frame=true&margin-w=4&margin-h=4" alt="GitHub Profile Trophy" height="150" />
 </div>
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ReyesXTech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <!-- Top Languages (Sucesor oficial y estable) -->
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ReyesXTech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </div>
 
 <br>
